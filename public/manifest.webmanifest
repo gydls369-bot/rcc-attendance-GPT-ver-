@@ -1,0 +1,12 @@
+{
+  "name": "RCC 러닝 크루 출석 관리",
+  "short_name": "RCC 출석부",
+  "description": "RCC 러닝 크루 출석 관리",
+  "lang": "ko-KR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f6f3",
+  "theme_color": "#18211e",
+  "icons": [{ "src": "./rcc-mark.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
